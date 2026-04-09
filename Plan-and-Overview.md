@@ -1,5 +1,3 @@
-**Welcome to the Pomodoro-by-kyo wiki!**
-
 **Future Improvements:**
 
 - Add alarm sounds or music when Pomodoro timer ends.
